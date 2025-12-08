@@ -14,4 +14,4 @@ Um launcher elegante, seguro e totalmente offline para organizar, exibir e jogar
 
 Perfeito para quem tem dezenas (ou centenas) de VNs e quer uma biblioteca bonita, rápida e organizada.
 
-Feito com por apaixonados por Visual Novels.).
+Feito com por apaixonados por Visual Novels ass mestre-pogramador-ai .).
